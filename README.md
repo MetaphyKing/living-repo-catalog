@@ -261,7 +261,7 @@ Whether it is a **Multimodal Collective**, a **Context Persistence Engine**, or 
 | [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | https://github.com/awesome-selfhosted/awesome-selfhosted | Starred | A list of Free Software network services and web applications which can be hosted on your own servers |
 | [awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading) | https://github.com/paperswithbacktest/awesome-systematic-trading | Starred | A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading. |
 | [bermuda](https://github.com/agittins/bermuda) | https://github.com/agittins/bermuda | Starred | Bermuda Bluetooth/BLE Triangulation / Trilateration for HomeAssistant |
-| [book-to-skill](https://github.com/virgiliojr94/book-to-skill) | https://github.com/virgiliojr94/book-to-skill | Starred | Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work. |
+| [book-to-skill](https://github.com/virgiliojr94/book-to-skill) | https://github.com/virgiliojr94/book-to-skill | Starred | Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents. |
 | [browser-use](https://github.com/browser-use/browser-use) | https://github.com/browser-use/browser-use | Starred | Browser Use: open source browser agent infrastructure |
 | [buzz](https://github.com/block/buzz) | https://github.com/block/buzz | Starred | A hive mind communication platform |
 | [cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) | https://github.com/tjboudreaux/cc-thinking-skills | Starred | 28 eval-informed mental models and critical-thinking skills for Claude Code, GitHub Copilot, Codex, Cursor, and other Agent Skills-compatible tools |
@@ -354,6 +354,7 @@ Whether it is a **Multimodal Collective**, a **Context Persistence Engine**, or 
 | [py-webrtcvad](https://github.com/wiseman/py-webrtcvad) | https://github.com/wiseman/py-webrtcvad | Starred | Python interface to the WebRTC Voice Activity Detector |
 | [RAG-Anything](https://github.com/HKUDS/RAG-Anything) | https://github.com/HKUDS/RAG-Anything | Starred | "RAG-Anything: All-in-One RAG Framework" |
 | [RapidRAW](https://github.com/CyberTimon/RapidRAW) | https://github.com/CyberTimon/RapidRAW | Starred | A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind. |
+| [rea](https://github.com/morluto/rea) | https://github.com/morluto/rea | Starred | Reverse engineer anything with agents, from app behavior down to native binaries. |
 | [read-aloud](https://github.com/Read-Aloud/read-aloud) | https://github.com/Read-Aloud/read-aloud | Starred | An awesome browser extension that reads aloud webpage content with one click |
 | [Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | https://github.com/CorentinJ/Real-Time-Voice-Cloning | Starred | Clone a voice in 5 seconds to generate arbitrary speech in real-time |
 | [reefy](https://github.com/reefyai/reefy) | https://github.com/reefyai/reefy | Starred | The platform for AI computers |
@@ -394,6 +395,7 @@ Whether it is a **Multimodal Collective**, a **Context Persistence Engine**, or 
 | [voicebox](https://github.com/jamiepine/voicebox) | https://github.com/jamiepine/voicebox | Starred | The open-source AI voice studio. Clone, dictate, create. |
 | [VoiceStudio](https://github.com/debpalash/VoiceStudio) | https://github.com/debpalash/VoiceStudio | Starred | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. |
 | [VoxCPM](https://github.com/OpenBMB/VoxCPM) | https://github.com/OpenBMB/VoxCPM | Starred | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning |
+| [vscode](https://github.com/microsoft/vscode) | https://github.com/microsoft/vscode | Starred | Visual Studio Code |
 | [Wan2.2](https://github.com/Wan-Video/Wan2.2) | https://github.com/Wan-Video/Wan2.2 | Starred | Wan: Open and Advanced Large-Scale Video Generative Models |
 | [x-algorithm](https://github.com/xai-org/x-algorithm) | https://github.com/xai-org/x-algorithm | Starred | Algorithm powering the For You feed on X |
 ---table-end---
