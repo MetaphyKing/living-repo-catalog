@@ -354,7 +354,7 @@ Whether it is a **Multimodal Collective**, a **Context Persistence Engine**, or 
 | [py-webrtcvad](https://github.com/wiseman/py-webrtcvad) | https://github.com/wiseman/py-webrtcvad | Starred | Python interface to the WebRTC Voice Activity Detector |
 | [RAG-Anything](https://github.com/HKUDS/RAG-Anything) | https://github.com/HKUDS/RAG-Anything | Starred | "RAG-Anything: All-in-One RAG Framework" |
 | [RapidRAW](https://github.com/CyberTimon/RapidRAW) | https://github.com/CyberTimon/RapidRAW | Starred | A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind. |
-| [rea](https://github.com/morluto/rea) | https://github.com/morluto/rea | Starred | Reverse engineer anything with agents, from app behavior down to native binaries. |
+| [rea](https://github.com/morluto/rea) | https://github.com/morluto/rea | Starred | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM |
 | [read-aloud](https://github.com/Read-Aloud/read-aloud) | https://github.com/Read-Aloud/read-aloud | Starred | An awesome browser extension that reads aloud webpage content with one click |
 | [Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | https://github.com/CorentinJ/Real-Time-Voice-Cloning | Starred | Clone a voice in 5 seconds to generate arbitrary speech in real-time |
 | [reefy](https://github.com/reefyai/reefy) | https://github.com/reefyai/reefy | Starred | The platform for AI computers |
@@ -387,7 +387,7 @@ Whether it is a **Multimodal Collective**, a **Context Persistence Engine**, or 
 | [Trail-Code](https://github.com/trailhq/Trail-Code) | https://github.com/trailhq/Trail-Code | Starred | One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off. |
 | [TransformerLens](https://github.com/TransformerLensOrg/TransformerLens) | https://github.com/TransformerLensOrg/TransformerLens | Starred | A library for mechanistic interpretability of GPT-style language models |
 | [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | https://github.com/Egonex-AI/Understand-Anything | Starred | Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more. |
-| [unsloth](https://github.com/unslothai/unsloth) | https://github.com/unslothai/unsloth | Starred | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
+| [unsloth](https://github.com/unslothai/unsloth) | https://github.com/unslothai/unsloth | Starred | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
 | [unsloth-zoo](https://github.com/unslothai/unsloth-zoo) | https://github.com/unslothai/unsloth-zoo | Starred | Utils for Unsloth https://github.com/unslothai/unsloth |
 | [VibeVoice](https://github.com/microsoft/VibeVoice) | https://github.com/microsoft/VibeVoice | Starred | Open-Source Frontier Voice AI |
 | [ViMax](https://github.com/HKUDS/ViMax) | https://github.com/HKUDS/ViMax | Starred | "ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator All-in-One)" |
