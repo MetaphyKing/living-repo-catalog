@@ -354,7 +354,7 @@ Whether it is a **Multimodal Collective**, a **Context Persistence Engine**, or 
 | [py-webrtcvad](https://github.com/wiseman/py-webrtcvad) | https://github.com/wiseman/py-webrtcvad | Starred | Python interface to the WebRTC Voice Activity Detector |
 | [RAG-Anything](https://github.com/HKUDS/RAG-Anything) | https://github.com/HKUDS/RAG-Anything | Starred | "RAG-Anything: All-in-One RAG Framework" |
 | [RapidRAW](https://github.com/CyberTimon/RapidRAW) | https://github.com/CyberTimon/RapidRAW | Starred | A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind. |
-| [rea](https://github.com/morluto/rea) | https://github.com/morluto/rea | Starred | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM |
+| [rea](https://github.com/morluto/rea) | https://github.com/morluto/rea | Starred | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools |
 | [read-aloud](https://github.com/Read-Aloud/read-aloud) | https://github.com/Read-Aloud/read-aloud | Starred | An awesome browser extension that reads aloud webpage content with one click |
 | [Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | https://github.com/CorentinJ/Real-Time-Voice-Cloning | Starred | Clone a voice in 5 seconds to generate arbitrary speech in real-time |
 | [reefy](https://github.com/reefyai/reefy) | https://github.com/reefyai/reefy | Starred | The platform for AI computers |
