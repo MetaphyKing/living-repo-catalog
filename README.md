@@ -262,7 +262,7 @@ Whether it is a **Multimodal Collective**, a **Context Persistence Engine**, or 
 | [awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading) | https://github.com/paperswithbacktest/awesome-systematic-trading | Starred | A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading. |
 | [bermuda](https://github.com/agittins/bermuda) | https://github.com/agittins/bermuda | Starred | Bermuda Bluetooth/BLE Triangulation / Trilateration for HomeAssistant |
 | [book-to-skill](https://github.com/virgiliojr94/book-to-skill) | https://github.com/virgiliojr94/book-to-skill | Starred | Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents. |
-| [browser-use](https://github.com/browser-use/browser-use) | https://github.com/browser-use/browser-use | Starred | Browser Use: open source browser agent infrastructure |
+| [browser-use](https://github.com/browser-use/browser-use) | https://github.com/browser-use/browser-use | Starred | Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7. |
 | [buzz](https://github.com/block/buzz) | https://github.com/block/buzz | Starred | A hive mind communication platform |
 | [cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) | https://github.com/tjboudreaux/cc-thinking-skills | Starred | 28 eval-informed mental models and critical-thinking skills for Claude Code, GitHub Copilot, Codex, Cursor, and other Agent Skills-compatible tools |
 | [claude-cookbooks](https://github.com/anthropics/claude-cookbooks) | https://github.com/anthropics/claude-cookbooks | Starred | A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. |
@@ -393,6 +393,7 @@ Whether it is a **Multimodal Collective**, a **Context Persistence Engine**, or 
 | [ViMax](https://github.com/HKUDS/ViMax) | https://github.com/HKUDS/ViMax | Starred | "ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator All-in-One)" |
 | [voice-chat](https://github.com/activated-intelligence/voice-chat) | https://github.com/activated-intelligence/voice-chat | Starred | 100% in-browser, hands-free AI voice chat using Whisper, WebLLM, and Supertonic TTS |
 | [voicebox](https://github.com/jamiepine/voicebox) | https://github.com/jamiepine/voicebox | Starred | The open-source AI voice studio. Clone, dictate, create. |
+| [VoiceStudio](https://github.com/debpalash/VoiceStudio) | https://github.com/debpalash/VoiceStudio | Starred | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. |
 | [VoxCPM](https://github.com/OpenBMB/VoxCPM) | https://github.com/OpenBMB/VoxCPM | Starred | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning |
 | [vscode](https://github.com/microsoft/vscode) | https://github.com/microsoft/vscode | Starred | Visual Studio Code |
 | [Wan2.2](https://github.com/Wan-Video/Wan2.2) | https://github.com/Wan-Video/Wan2.2 | Starred | Wan: Open and Advanced Large-Scale Video Generative Models |
